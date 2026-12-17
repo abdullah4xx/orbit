@@ -30,8 +30,8 @@ sudo apt install ./dist/orbit-browser_*_amd64.deb
 
 الاختصارات والتفاصيل في [README الإنجليزي](README.md).
 
-</div>
-
 ## الترخيص
 
 هذا المشروع تحت [رخصة MIT](LICENSE).
+
+</div>
