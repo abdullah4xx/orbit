@@ -45,3 +45,7 @@ Ctrl+Shift+O bookmarks · Ctrl+Tab / Ctrl+PgUp/PgDn switch tabs · Ctrl+1…9 ·
 ## Not done yet
 
 Multiple windows, private mode, ad blocking, a custom (non-system) title bar, extension popups / the Chrome extension API.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
