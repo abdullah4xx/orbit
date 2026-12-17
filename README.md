@@ -1,3 +1,5 @@
+**English** · [العربية](README.ar.md)
+
 # Orbit
 
 A browser whose whole interface (tabs, address bar, menus, new-tab page, settings) is plain HTML/CSS in `ui/`.
